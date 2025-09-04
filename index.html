@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilo.css">
+    <title>Document</title>
+</head>
+<body>
+   <header>
+    <h1>Estudos de Hoje</h1>
+  </header>
+
+  <div class="container">
+    <!-- Meta de Estudo -->
+    <div class="meta-input">
+      <label for="metaHoras">Qual sua meta de horas hoje?</label>
+      <input type="number" id="metaHoras" placeholder="Ex: 5" />
+    </div>
+
+    <!-- Barra de Progresso -->
+    <div class="progresso">
+      <strong>Progresso:</strong>
+      <div class="barra">
+        <div class="barra-preenchida"></div>
+      </div>
+    </div>
+
+    <!-- Ações -->
+    <div class="acoes">
+      <button>+30min</button>
+      <button>+1h</button>
+    </div>
+
+    <!-- Mensagem pro infeliz se motivar -->
+    <div class="mensagem">Faltam 2h 30min</div>
+
+    <!-- botao do Reset -->
+    <button class="resetar">Resetar Dia</button>
+  </div>
+
+  <!-- Parte de baixo -->
+  <nav>
+    <a href="#">Estudo</a>
+    <a href="#">Histórico</a>
+    <a href="#">Configurações</a>
+  </nav>
+</body>
+</html>
